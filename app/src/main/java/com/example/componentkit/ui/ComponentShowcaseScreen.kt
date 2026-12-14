@@ -76,7 +76,7 @@ fun ComponentShowcaseScreen(
                 Text("Hello, ${name.ifBlank { "student" }}! This card reads only from  MaterialTheme.")
             }
             Text("My Own Component")
-            KitSearchBar(value = searchQuery, onValueChange = {searchQuery = it})
+//            KitSearchBar(value = searchQuery, onValueChange = {searchQuery = it})
         }
     }
 }
