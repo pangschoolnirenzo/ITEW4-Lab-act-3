@@ -1,7 +1,5 @@
 package com.example.componentkit.ui.components
 
-package com.example.componentkit.ui.components
-
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
