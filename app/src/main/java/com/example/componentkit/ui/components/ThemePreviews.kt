@@ -7,6 +7,10 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -61,6 +65,8 @@ private fun StatusChipPreview() {
 @ThemePreviews
 @Composable
 private fun KitCardPreviewPreview() {
+    var expanded by remember { mutableStateOf(false) }
+
     AppTheme(dynamicColor = false) {
         Surface {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -74,7 +80,7 @@ private fun KitCardPreviewPreview() {
                 KitCard(
                     title = "Opened Card",
                     subtitle = "A card that is Opened",
-                    expanded = true,
+                    expanded = expanded,
                     onExpandedChange = {},
                     details = {}
                 );
